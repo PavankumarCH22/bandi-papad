@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Javvarisi Vadam Sago">
+  <defs>
+    <radialGradient id="pearl" cx="36%" cy="28%" r="70%">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#f1eadc"/>
+      <stop offset="1" stop-color="#d7c6a7"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#4e2c13" flood-opacity=".38"/>
+    </filter>
+  </defs>
+  <rect width="900" height="560" fill="#d7ad77"/>
+  <path d="M0 435c135-84 307-75 438-41 188 49 276-4 462-31v197H0z" fill="#9d6f3d" opacity=".42"/>
+  <ellipse cx="450" cy="300" rx="325" ry="200" fill="#8f602c" opacity=".35" filter="url(#shadow)"/>
+  <g filter="url(#shadow)">
+    <ellipse cx="351" cy="230" rx="112" ry="94" fill="#f4ead5"/>
+    <ellipse cx="493" cy="215" rx="128" ry="100" fill="#f7efe0"/>
+    <ellipse cx="572" cy="320" rx="118" ry="98" fill="#f1e4cd"/>
+    <ellipse cx="394" cy="346" rx="134" ry="107" fill="#f5ecdb"/>
+    <ellipse cx="474" cy="292" rx="162" ry="124" fill="#fbf4e6"/>
+  </g>
+  <g fill="url(#pearl)">
+    <circle cx="340" cy="184" r="18"/><circle cx="376" cy="195" r="20"/><circle cx="414" cy="214" r="17"/>
+    <circle cx="466" cy="184" r="18"/><circle cx="506" cy="195" r="21"/><circle cx="548" cy="218" r="18"/>
+    <circle cx="304" cy="244" r="19"/><circle cx="347" cy="254" r="21"/><circle cx="395" cy="270" r="18"/>
+    <circle cx="448" cy="255" r="20"/><circle cx="499" cy="267" r="21"/><circle cx="552" cy="275" r="18"/>
+    <circle cx="606" cy="300" r="20"/><circle cx="339" cy="326" r="18"/><circle cx="389" cy="340" r="21"/>
+    <circle cx="440" cy="358" r="18"/><circle cx="492" cy="344" r="20"/><circle cx="543" cy="362" r="18"/>
+  </g>
+</svg>

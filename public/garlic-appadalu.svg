@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Vellulli Garlic Appadalu">
+  <defs>
+    <radialGradient id="papad" cx="48%" cy="44%" r="65%">
+      <stop offset="0" stop-color="#fff0c2"/>
+      <stop offset=".62" stop-color="#e7bd75"/>
+      <stop offset="1" stop-color="#b97635"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#090604" flood-opacity=".5"/>
+    </filter>
+  </defs>
+  <rect width="900" height="560" fill="#26170c"/>
+  <rect y="0" width="900" height="560" fill="url(#grain)" opacity=".25"/>
+  <ellipse cx="450" cy="302" rx="314" ry="192" fill="#080706" opacity=".62"/>
+  <ellipse cx="450" cy="278" rx="276" ry="169" fill="#11100f"/>
+  <g filter="url(#shadow)">
+    <ellipse cx="383" cy="272" rx="210" ry="135" fill="url(#papad)" transform="rotate(-9 383 272)"/>
+    <ellipse cx="526" cy="260" rx="214" ry="132" fill="url(#papad)" transform="rotate(10 526 260)"/>
+    <ellipse cx="448" cy="314" rx="230" ry="142" fill="url(#papad)" transform="rotate(-2 448 314)"/>
+  </g>
+  <g fill="#fff8ec" opacity=".95">
+    <path d="M160 86c35-47 80-43 94 7 15 52-30 92-77 65-29-17-39-44-17-72z"/>
+    <path d="M732 75c38-34 78-18 79 30 1 53-49 79-88 43-24-23-20-51 9-73z"/>
+  </g>
+  <g fill="#4b2b17" opacity=".78">
+    <circle cx="371" cy="267" r="4"/><circle cx="466" cy="303" r="3"/><circle cx="554" cy="256" r="4"/>
+    <circle cx="610" cy="319" r="3"/><circle cx="317" cy="332" r="3"/><circle cx="450" cy="222" r="3"/>
+  </g>
+  <g stroke="#5c341b" stroke-width="5" stroke-linecap="round" opacity=".65">
+    <path d="M356 216l31 16"/><path d="M515 221l25 19"/><path d="M416 354l38 12"/><path d="M577 352l28 14"/>
+  </g>
+</svg>

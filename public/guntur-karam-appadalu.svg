@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Guntur Karam Appadalu">
+  <defs>
+    <radialGradient id="karam" cx="45%" cy="37%" r="68%">
+      <stop offset="0" stop-color="#ffbe55"/>
+      <stop offset=".56" stop-color="#ef6c24"/>
+      <stop offset="1" stop-color="#b52818"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="15" flood-color="#160403" flood-opacity=".52"/>
+    </filter>
+  </defs>
+  <rect width="900" height="560" fill="#2a1209"/>
+  <g fill="#a41d13" opacity=".9">
+    <path d="M115 70c87 2 126 34 160 92-85-2-132-31-160-92z"/>
+    <path d="M681 73c80 3 127 35 157 94-80 0-132-33-157-94z"/>
+    <path d="M704 429c72-34 132-26 180 23-77 30-134 20-180-23z"/>
+  </g>
+  <ellipse cx="449" cy="303" rx="306" ry="181" fill="#6d3219" filter="url(#shadow)"/>
+  <g filter="url(#shadow)">
+    <ellipse cx="376" cy="290" rx="201" ry="126" fill="url(#karam)" transform="rotate(14 376 290)"/>
+    <ellipse cx="526" cy="271" rx="208" ry="131" fill="url(#karam)" transform="rotate(-12 526 271)"/>
+    <ellipse cx="463" cy="345" rx="215" ry="128" fill="url(#karam)" transform="rotate(4 463 345)"/>
+  </g>
+  <g fill="#67120d">
+    <circle cx="317" cy="271" r="8"/><circle cx="389" cy="221" r="6"/><circle cx="492" cy="275" r="7"/>
+    <circle cx="582" cy="312" r="8"/><circle cx="428" cy="375" r="6"/><circle cx="530" cy="400" r="7"/>
+    <circle cx="611" cy="242" r="6"/><circle cx="351" cy="349" r="7"/>
+  </g>
+  <g stroke="#4c2313" stroke-width="6" stroke-linecap="round" opacity=".72">
+    <path d="M337 230l35 21"/><path d="M465 219l31 18"/><path d="M566 350l35 14"/><path d="M413 417l45 9"/>
+  </g>
+</svg>
